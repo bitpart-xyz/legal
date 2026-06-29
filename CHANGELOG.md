@@ -1,5 +1,13 @@
 # Changelog
 
+## [v2026.06.29-2] — 2026-06-29
+
+### Open Source Notices
+
+Add canonical open source license text from System Package Data Exchange
+
+---
+
 ## [v2026.06.29] — 2026-06-29
 
 ### Consolidated Terms
