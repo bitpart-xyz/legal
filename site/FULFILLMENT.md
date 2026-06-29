@@ -1,3 +1,3 @@
 # Fulfillment Policy
 
-([See Section 6 of the Shop Terms of Use](https://bitpart.com/legal/terms-of-service))
+([See Sections 3.3 and 3.4 of the Bit Part LLC Terms & Conditions](https://bitpart.com/legal/terms))
