@@ -1,6 +1,6 @@
 # Bit Part LLC: Terms & Conditions
 
-**Version 2.0 · Effective June 29, 2026**
+**Version 2.0 · Effective July 5, 2026**
 *Reading Time: 10-23 minutes*
 
 ## Summary
@@ -147,9 +147,9 @@ For EEA users, see **Section 15.2** regarding mandatory rights under EU Directiv
 
 You may not transfer or assign the Software or this Agreement to another party without our prior written consent. If we consent and you transfer the Software, you must transfer all copies of the Software and Documentation to the new licensee, and destroy or return to us any copies you were unable to transfer.
 
-### 4.4 Open Source Components
+### 4.4 Third-Party and Open Source Components
 
-Some Software components are subject to open source licenses. A list of these components, their licenses, and source code availability (where required) is at [bitpart.com/legal/opensource](https://bitpart.com/legal/opensource) or available on request. Open source license terms are incorporated by reference and take precedence over this Agreement only to the extent of any conflict, and only with respect to those specific components.
+Some Software is distributed with third-party software components, including but not limited to proprietary runtime libraries and open source software. Each is governed by its own license, incorporated by reference and controlling over this Agreement only to the extent of conflict and only as to that component. A list of components, their licenses, and source code availability (where required) is at bitpart.com/legal/thirdparty or available on request. Subject to those licenses, Sections 4.2, 8.2, and 9 apply to these components as if they were Software, and their licensors are "suppliers" under Section 10.
 
 ### 4.5 Software Term and Termination
 
@@ -424,7 +424,7 @@ If any provision of this Agreement is found invalid, illegal, or unenforceable, 
 
 ### 14.3 Entire Agreement
 
-This Agreement, together with the Privacy Policy, any applicable product addenda, any Order Form, and any open source notices, is the complete and exclusive statement of the agreement between you and us, and supersedes all proposals or prior agreements, oral or written, on its subject matter.
+This Agreement, together with the Privacy Policy, any applicable product addenda, any Order Form, and any third-party notices, is the complete and exclusive statement of the agreement between you and us, and supersedes all proposals or prior agreements, oral or written, on its subject matter.
 
 ### 14.4 Waiver
 

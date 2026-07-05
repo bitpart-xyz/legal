@@ -1,5 +1,13 @@
 # Changelog
 
+## [v2026.07.05] — 2026-07-05
+
+### Third-Party Notices
+
+Update Open Source Notices references to clarify that third-party components may be both open and closed source.
+
+---
+
 ## [v2026.06.29-2] — 2026-06-29
 
 ### Open Source Notices
