@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "components": [
+    {
+      "key": "cpython",
+      "name": "CPython",
+      "version": null,
+      "license_id": "PSF-2.0",
+      "license_sha256": null
+    },
+    {
+      "key": "libffi",
+      "name": "libffi",
+      "version": null,
+      "license_id": "MIT",
+      "license_sha256": "1116918cd79ef7c5252ae35c16dff3e06c8fcb6447d3f9514f8e0841ed6fec43"
+    },
+    {
+      "key": "liblzma",
+      "name": "XZ Utils",
+      "version": null,
+      "license_id": "0BSD",
+      "license_sha256": null
+    },
+    {
+      "key": "mpdecimal",
+      "name": "mpdecimal",
+      "version": null,
+      "license_id": "BSD-2-Clause",
+      "license_sha256": null
+    },
+    {
+      "key": "openssl",
+      "name": "OpenSSL",
+      "version": null,
+      "license_id": "Apache-2.0",
+      "license_sha256": null
+    },
+    {
+      "key": "psutil",
+      "name": "psutil",
+      "version": "7.2.2",
+      "license_id": "BSD-3-Clause",
+      "license_sha256": "7ce01ad04dc2b07baad09c399b9f56506c650ae43b6229e72439901337253e1c"
+    },
+    {
+      "key": "pycryptodome",
+      "name": "pycryptodome",
+      "version": "3.23.0",
+      "license_id": "BSD-2-Clause and Public Domain",
+      "license_sha256": "fa5309e5d0a5a1c7d53b78e3e839ae0a67fcaf462f7236671a7ba303e5f8cc6f"
+    },
+    {
+      "key": "pyside6",
+      "name": "PySide6",
+      "version": "6.11.1",
+      "license_id": "LGPL-3.0",
+      "license_sha256": null
+    },
+    {
+      "key": "qt",
+      "name": "Qt",
+      "version": null,
+      "license_id": "LGPL-3.0",
+      "license_sha256": null
+    },
+    {
+      "key": "shiboken6",
+      "name": "shiboken6",
+      "version": "6.11.1",
+      "license_id": "LGPL-3.0",
+      "license_sha256": null
+    },
+    {
+      "key": "vcredist",
+      "name": "Microsoft Visual C++ Runtime",
+      "version": null,
+      "license_id": "LicenseRef-Microsoft-VCRedist",
+      "license_sha256": "e46452fbb3baecb56b38a14c9bae47ef352d1180cc2bd08a0a2e8acb325e87bb"
+    }
+  ]
+}
