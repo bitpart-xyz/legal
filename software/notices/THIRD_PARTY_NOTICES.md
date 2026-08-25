@@ -24,7 +24,7 @@ with your own compatible build.
 
 Corresponding source for the exact version of Qt distributed with this application
 is published at the official Qt archive:
-https://download.qt.io/archive/qt/6.11/6.11.1/
+https://download.qt.io/archive/qt/6.11/6.11.2/
 
 In addition, for three (3) years from the date this software was distributed to
 you, Bit Part LLC will provide the complete corresponding source for the
@@ -240,11 +240,11 @@ Koki Takahashi
 Lauro de Lima
 ```
 
-## PySide6 6.11.1
+## PySide6 6.11.2
 
 License: LGPL-3.0 — full text under "GNU Lesser General Public License v3.0 (incorporating GNU GPL v3.0)" in Full License Texts below.
 
-## shiboken6 6.11.1
+## shiboken6 6.11.2
 
 License: LGPL-3.0 — full text under "GNU Lesser General Public License v3.0 (incorporating GNU GPL v3.0)" in Full License Texts below.
 
