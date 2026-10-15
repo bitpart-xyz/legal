@@ -46,14 +46,14 @@
     {
       "key": "pycryptodome",
       "name": "pycryptodome",
-      "version": "3.23.0",
+      "version": "4.0.0",
       "license_id": "BSD-2-Clause and Public Domain",
-      "license_sha256": "fa5309e5d0a5a1c7d53b78e3e839ae0a67fcaf462f7236671a7ba303e5f8cc6f"
+      "license_sha256": "12f13d7f6f3bfb2f952c150aedc2a5a878f5b05921e5b4d175dc6f4421efe8a9"
     },
     {
       "key": "pyside6",
       "name": "PySide6",
-      "version": "6.11.2",
+      "version": "6.12.0",
       "license_id": "LGPL-3.0",
       "license_sha256": null
     },
@@ -67,7 +67,7 @@
     {
       "key": "shiboken6",
       "name": "shiboken6",
-      "version": "6.11.2",
+      "version": "6.12.0",
       "license_id": "LGPL-3.0",
       "license_sha256": null
     },

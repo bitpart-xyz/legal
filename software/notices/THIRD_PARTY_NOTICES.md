@@ -24,7 +24,7 @@ with your own compatible build.
 
 Corresponding source for the exact version of Qt distributed with this application
 is published at the official Qt archive:
-https://download.qt.io/archive/qt/6.11/6.11.2/
+https://download.qt.io/archive/qt/6.12/6.12.0/
 
 In addition, for three (3) years from the date this software was distributed to
 you, Bit Part LLC will provide the complete corresponding source for the
@@ -120,7 +120,7 @@ ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
 SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 ```
 
-## pycryptodome 3.23.0
+## pycryptodome 4.0.0
 
 License: BSD-2-Clause and Public Domain
 
@@ -130,6 +130,10 @@ and partially released under the BSD 2-Clause license.
 
 In either case, there are minimal if no restrictions on the redistribution,
 modification and usage of the software.
+
+Files that do not include the license text refer to it with an SPDX tag:
+``SPDX-License-Identifier: BSD-2-Clause`` for the BSD license below
+(``SPDX-FileCopyrightText`` gives the copyright notice).
 
 Public domain
 =============
@@ -186,65 +190,13 @@ SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER
 CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY,
 OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
-
-Simon Arneaud
-Nevins Bartolomeo
-Thorsten E. Behrens
-Tim Berners-Lee
-Frédéric Bertolus
-Ian Bicking
-Joris Bontje
-Antoon Bosselaers
-Andrea Bottoni
-Jean-Paul Calderone
-Sergey Chernov
-Geremy Condra
-Jan Dittberner
-Andrew Eland
-Philippe Frycia
-Peter Gutmann
-Hirendra Hindocha
-Nikhil Jhingan
-Sebastian Kayser
-Ryan Kelly
-Andrew M. Kuchling
-Piers Lauder
-Legrandin
-M.-A. Lemburg
-Wim Lewis
-Darsey C. Litzenberger
-Richard Mitchell
-Mark Moraes
-Lim Chee Siang
-Bryan Olson
-Wallace Owen
-Colin Plumb
-Robey Pointer
-Lorenz Quack
-Sebastian Ramacher
-Jeethu Rao
-James P. Rutledge
-Matt Schreiner
-Peter Simmons
-Janne Snabb
-Tom St. Denis
-Anders Sundman
-Paul Swartz
-Fabrizio Tarizzo
-Kevin M. Turner
-Barry A. Warsaw
-Eric Young
-Hannes van Niekerk
-Stefan Seering
-Koki Takahashi
-Lauro de Lima
 ```
 
-## PySide6 6.11.2
+## PySide6 6.12.0
 
 License: LGPL-3.0 — full text under "GNU Lesser General Public License v3.0 (incorporating GNU GPL v3.0)" in Full License Texts below.
 
-## shiboken6 6.11.2
+## shiboken6 6.12.0
 
 License: LGPL-3.0 — full text under "GNU Lesser General Public License v3.0 (incorporating GNU GPL v3.0)" in Full License Texts below.
 

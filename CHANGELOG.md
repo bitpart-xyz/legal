@@ -1,5 +1,13 @@
 # Changelog
 
+## [v2026.10.15] — 2026-10-15
+
+### Update Third-Party Notices
+
+Update third-party notices (3 changes).
+
+---
+
 ## [v2026.08.25] — 2026-08-25
 
 ### Update Third-Party Notices
