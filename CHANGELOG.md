@@ -1,5 +1,13 @@
 # Changelog
 
+## [v2026.12.02] — 2026-12-02
+
+### Add Trade-Up Program terms for US and EU
+
+Add separate Trade-Up Program terms and conditions for the US and EU, plus a README explaining which version applies based on where the customer participates (US web shop, EU web shop, or distributor MOBY TEC GmbH).
+
+---
+
 ## [v2026.10.15] — 2026-10-15
 
 ### Update Third-Party Notices
